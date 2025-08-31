@@ -1,0 +1,78 @@
+* {
+    font-family: "Winky Sans", sans-serif;
+}
+body {
+    background-color: rgb(251, 238, 238);
+}
+.bg-pink {
+    background-color: #fac6d2;
+}
+.bg-pinkdark {
+    background-color: #805360;
+}
+.btn-pinkdark {
+    background-color: #805360;
+}
+.btn-pinkdark:hover {
+    background-color: #805360;
+}
+.navbar-toggler {
+    box-shadow: none !important;
+    outline: none !important;
+    border: none !important;
+}
+.form-control:focus {
+    box-shadow: none !important;
+    border: none !important;
+}
+.carousel-item {
+    height: 65vh; 
+}
+.carrousel-bg-1 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), 
+    url("images/c1.jpg");
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+}
+.carrousel-bg-2 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), 
+    url("images/c2.jpg");
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+}
+.carrousel-bg-3 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), 
+    url("images/c3.jpg");
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+}
+.card-pink {
+    background-color: #ffd5df;
+}
+.pink-card-border {
+    border: 2px solid rgb(247, 148, 199);
+}
+.card-pinkdark {
+    background-color: #805360;
+    color: white;
+}
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+}
+@media (max-width: 768px) {
+    .carousel-item {
+        height: 50vh;
+    }
+}
+@media (max-width: 480px) {
+    .carousel-item {
+        height: 30vh;
+    }
+}
